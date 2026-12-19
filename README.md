@@ -22,20 +22,20 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-    <img src="profile/cards/stats-light.svg" alt="GitHub stats for NEXINSx: 164 commits, 18 pull requests, 12 issues, 6 stars and 9 repositories (sample data)." width="49%">
+    <img src="profile/cards/stats-light.svg" alt="GitHub stats for NEXINSx: 15 commits, 2 pull requests, 0 issues, 2 stars and 21 repositories." width="49%">
   </picture>
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-    <img src="profile/cards/languages-light.svg" alt="Language mix for NEXINSx: JavaScript 46%, HTML 22%, Python 13%, TypeScript 10%, CSS 6%, Other 3% (sample data)." width="49%">
+    <img src="profile/cards/languages-light.svg" alt="Language mix for NEXINSx: TypeScript 88%, C# 5%, JavaScript 5%, Rust 1%, Python 1%, Other 0%." width="49%">
   </picture>
 </p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img src="profile/cards/streak-light.svg" alt="Contribution graph for NEXINSx: 887 contributions in the last year, with current and longest streaks (sample data)." width="100%">
+  <img src="profile/cards/streak-light.svg" alt="Contribution graph for NEXINSx: 30 contributions in the last year, with current and longest streaks." width="100%">
 </picture>
 
 <picture>
