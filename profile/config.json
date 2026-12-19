@@ -1,0 +1,99 @@
+{
+  "username": "NEXINSx",
+  "name": "NEXINSx",
+  "role": "AI Engineer | ML & Automation | Agentic AI Dev",
+  "location": "Siliguri, WB, India",
+  "photo": "profile/photo.png",
+  "about": [
+    {
+      "message": "Building agentic AI workflows that solve real-world problems",
+      "date": "2026-12-19"
+    },
+    {
+      "message": "Learning advanced deep learning, AI in business and LLM deployment",
+      "date": "2026-12-14"
+    },
+    {
+      "message": "Shipped FARMFRESH, a full-stack marketplace for local farms",
+      "date": "2026-11-20"
+    },
+    {
+      "message": "Started building in public on GitHub",
+      "date": "2024-01-15"
+    }
+  ],
+  "stack": [
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "Java",
+    "C++",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Flask",
+    "Flutter",
+    "Firebase",
+    "MySQL",
+    "Docker",
+    "Git",
+    "GitHub",
+    "Rust"
+  ],
+  "projects": [
+    {
+      "name": "FARMFRESH",
+      "url": "https://github.com/NEXINSx/FARMFRESH",
+      "description": "A full-stack marketplace that connects local farms directly to buyers.",
+      "language": "HTML",
+      "tags": ["Full stack", "Marketplace", "Web"]
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/NEXINSx/Portfolio",
+      "description": "A cinematic personal portfolio for showcasing my work and skills.",
+      "language": "TypeScript",
+      "tags": ["Portfolio", "Next.js", "UI"]
+    },
+    {
+      "name": "Birthday_Wish",
+      "url": "https://github.com/NEXINSx/Birthday_Wish",
+      "description": "An interactive birthday greeting page with playful animations.",
+      "language": "TypeScript",
+      "tags": ["Animation", "Web", "Fun"]
+    },
+    {
+      "name": "Smart-Health-Advisory-System",
+      "url": "https://github.com/NEXINSx/Smart-Health-Advisory-System",
+      "description": "An AI-powered health advisory system for clear, practical guidance.",
+      "language": "Python",
+      "tags": ["AI", "Health", "Python"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/nexinsx/",
+      "handle": "@nexinsx",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/NEXINSx",
+      "handle": "@NEXINSx",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/nexinsx/",
+      "handle": "in/nexinsx",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:nexinsx@gmail.com",
+      "handle": "nexinsx@gmail.com",
+      "icon": "mail"
+    }
+  ]
+}
